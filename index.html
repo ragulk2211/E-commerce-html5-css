@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+
+  <link rel="stylesheet" href="static/css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <img src="static/image/cropped_circle_image (10).png " style="width: 50px; height: 50px;" alt="">
+
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#"><i class="bi bi-house-door"></i>Home</a>
+            </li>
+
+
+          </ul>
+          <form class="search" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+            <button type="submit">Search</button>
+          </form>
+          <!-- <div class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#"><i class="bi bi-cart"></i>Cart</a>
+          </div> -->
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="cart">
+              <a class="btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions"
+                aria-backdropcontrols="offcanvasWithBothOptions"><i class="bi bi-cart2"></i><span>Cart</span></a>
+            </li>
+          </ul>
+          <div class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="bi bi-person-circle"></i>Accounts
+            </a>
+            <div class="down">
+              <ul class="dropdown-menu">
+
+                <li><a class="dropdown-item" href="#"><i class="bi bi-cart4"></i>Order</a></li>
+                <li><a class="dropdown-item" href="#"><i class="bi bi-person"></i>Profile</a></li>
+                <li>
+                  <hr class="dropdown-divider">
+                </li>
+
+                <div class="button">
+                  <form action=" ">
+
+                    <button type="button" class="bg" style="display: flex; margin-left: 15px;"> <i
+                        class="bi bi-box-arrow-right"></i> LogOut</button>
+                  </form>
+
+
+                </div>
+
+
+
+
+              </ul>
+
+
+
+            </div>
+
+
+          </div>
+        </div>
+    </nav>
+  </header>
+
+
+
+
+
+
+
+
+
+
+
+  <div class="carosel">
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel" data-bs-intervel="2500">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="static/image/movie.jpg" style="height: 500px;" class="d-block w-100" alt="">
+        </div>
+        <div class="carousel-item">
+          <img src="static/image/series.jpg" style="height: 500px;" class="d-block w-100" alt="">
+        </div>
+        <div class="carousel-item">
+          <img src="static/image/dressmain.jpg" style="height: 500px;" class="d-block w-100" alt="">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+
+
+  <div class="card-collection">
+    <div class="card-1" style="width: 18rem;">
+      <img src="static/image/home.jpg" class="card-img-top" alt="..." style="height: 400px;">
+      <div class="card-body">
+        <h5 class="card-title">Home-appliances</h5>
+        <p class="card-text">34% offer for home-appliances </p>
+        <a href="#" class="btn btn-primary">Add to Card</a>
+      </div>
+    </div>
+    <div class="card-1" style="width: 18rem;">
+      <img src="static/image/dress.jpg" class="card-img-top" alt="..." style="height: 400px;">
+      <div class="card-body">
+        <h5 class="card-title">Dress</h5>
+        <p class="card-text">34% offer for dress </p>
+        <a href="#" class="btn btn-primary">Add to Card</a>
+      </div>
+    </div>
+
+    <div class="card-1" style="width: 18rem;">
+      <img src="static/image/laptop.jpg" class="card-img-top" alt="..." style="height: 400px;">
+      <div class="card-body">
+        <h5 class="card-title">Laptop</h5>
+        <p class="card-text">31% offer for Laptop</p>
+        <a href="#" class="btn btn-primary">Add to Card</a>
+      </div>
+    </div>
+
+    <div class="card-1" style="width: 18rem;">
+      <img src="static/image/wallart.jpg" class="card-img-top" alt="..." style="height: 400px;">
+      <div class="card-body">
+        <h5 class="card-title">Wall-arts</h5>
+        <p class="card-text">27% offer for wall-arts </p>
+        <a href="#" class="btn btn-primary">Add to Card</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-collection2">
+    <div class="card-1" style="width: 18rem;">
+      <img src="static/image/comic.jpg" class="card-img-top" alt="..." style="height: 400px;">
+      <div class="card-body">
+        <h5 class="card-title">Marvel-Comic</h5>
+        <p class="card-text">39% offer for marve-comics </p>
+        <a href="#" class="btn btn-primary">Add to Card</a>
+      </div>
+    </div>
+
+    <div class="card-1" style="width: 18rem;">
+      <img src="static/image/toy.jpg" class="card-img-top" alt="..." style="height: 400px;">
+      <div class="card-body">
+        <h5 class="card-title">Action-Figure</h5>
+        <p class="card-text">13% offer for action-figures</p>
+        <a href="#" class="btn btn-primary">Add to Card</a>
+      </div>
+    </div>
+
+    <div class="card-1" style="width: 18rem;">
+      <img src="static/image/dc.jpg" class="card-img-top" alt="..." style="height: 400px;">
+      <div class="card-body">
+        <h5 class="card-title">Dc-Comics</h5>
+        <p class="card-text">43% offer for dc-comics</p>
+        <a href="#" class="btn btn-primary">Add to Card</a>
+      </div>
+    </div>
+
+    <div class="card-1" style="width: 18rem;">
+      <img src="static/image/Game of Thrones (TV Series 2011– ).jpg" class="card-img-top" alt="..."
+        style="height: 400px;">
+      <div class="card-body">
+        <h5 class="card-title">Series</h5>
+        <p class="card-text"> Recent series </p>
+        <a href="#" class="btn btn-primary">Watch</a>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <footer>
+    <div class="b-footer">footer for the shoping-website </div>
+    <span class="icons">
+
+      <i class="bi bi-instagram"></i>
+      <i class="bi bi-twitter-x"></i>
+      <i class="bi bi-facebook"></i>
+      <i class="bi bi-whatsapp"></i>
+      <i class="bi bi-google"></i>
+
+    </span>
+
+
+
+
+  </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
